@@ -1,0 +1,6 @@
+version: '3'
+services:
+  web:
+    image: myweb:1.0
+    ports:
+      - "9090:8080"
